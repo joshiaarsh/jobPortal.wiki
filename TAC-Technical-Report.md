@@ -1,2 +1,2 @@
 Link to TAC Technical Report: ....
-https://drive.google.com/file/d/1g1JgQaJO-fRWni-85jAjbuYBlhf4J7UW/view?usp=sharing
+https://docs.google.com/file/d/1Pg4k5obEnG-N0DQZ5Gk6hc22bZYHnUtj/edit?usp=docslist_api&filetype=msword
